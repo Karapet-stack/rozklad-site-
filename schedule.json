@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-02T14:17:04",
-  "today": "2026-12-02",
-  "today_week_type": "denominator",
-  "today_week_label": "Знаменник",
+  "generated_at": "2026-12-08T13:30:28",
+  "today": "2026-12-08",
+  "today_week_type": "numerator",
+  "today_week_label": "Чисельник",
   "groups": [
     "Е-1",
     "Е-11",
@@ -4473,7 +4473,7 @@
       "time": "08:30–09:15",
       "group": "К-11",
       "subject": "📐 Креслення",
-      "conducted": false
+      "conducted": true
     },
     {
       "date": "2026-12-03",
@@ -4485,7 +4485,7 @@
       "time": "09:20–10:05",
       "group": "К-11",
       "subject": "📐 Креслення",
-      "conducted": false
+      "conducted": true
     },
     {
       "date": "2026-12-04",
@@ -4497,7 +4497,7 @@
       "time": "08:30–09:15",
       "group": "МБК-1",
       "subject": "🤖 Інженерна та компютерна графіка",
-      "conducted": false
+      "conducted": true
     },
     {
       "date": "2026-12-04",
@@ -4509,7 +4509,7 @@
       "time": "09:20–10:05",
       "group": "МБК-1",
       "subject": "🤖 Інженерна та компютерна графіка",
-      "conducted": false
+      "conducted": true
     },
     {
       "date": "2026-12-04",
@@ -4521,7 +4521,7 @@
       "time": "12:00–12:45",
       "group": "Е-21",
       "subject": "📐 Креслення",
-      "conducted": false
+      "conducted": true
     },
     {
       "date": "2026-12-04",
@@ -4533,7 +4533,7 @@
       "time": "12:50–13:35",
       "group": "Е-21",
       "subject": "📐 Креслення",
-      "conducted": false
+      "conducted": true
     },
     {
       "date": "2026-12-05",
@@ -4545,7 +4545,7 @@
       "time": "12:00–12:45",
       "group": "Е-21",
       "subject": "📐 Креслення",
-      "conducted": false
+      "conducted": true
     },
     {
       "date": "2026-12-05",
@@ -4557,7 +4557,7 @@
       "time": "12:50–13:35",
       "group": "Е-21",
       "subject": "📐 Креслення",
-      "conducted": false
+      "conducted": true
     },
     {
       "date": "2026-12-07",
@@ -4569,7 +4569,7 @@
       "time": "14:05–14:50",
       "group": "МБК-1",
       "subject": "🤖 Інженерна та компютерна графіка",
-      "conducted": false
+      "conducted": true
     },
     {
       "date": "2026-12-07",
@@ -4581,31 +4581,31 @@
       "time": "14:55–15:40",
       "group": "МБК-1",
       "subject": "🤖 Інженерна та компютерна графіка",
-      "conducted": false
+      "conducted": true
     },
     {
-      "date": "2026-12-09",
-      "weekday_index": 2,
-      "weekday": "Середа",
+      "date": "2026-12-08",
+      "weekday_index": 1,
+      "weekday": "Вівторок",
       "week_type": "numerator",
       "week_type_label": "Чисельник",
-      "lesson": 5,
-      "time": "12:20–13:05",
-      "group": "К-11",
+      "lesson": 7,
+      "time": "14:05–14:50",
+      "group": "Е-21",
       "subject": "📐 Креслення",
-      "conducted": false
+      "conducted": true
     },
     {
-      "date": "2026-12-09",
-      "weekday_index": 2,
-      "weekday": "Середа",
+      "date": "2026-12-08",
+      "weekday_index": 1,
+      "weekday": "Вівторок",
       "week_type": "numerator",
       "week_type_label": "Чисельник",
-      "lesson": 6,
-      "time": "13:10–13:55",
-      "group": "К-11",
+      "lesson": 8,
+      "time": "14:55–15:40",
+      "group": "Е-21",
       "subject": "📐 Креслення",
-      "conducted": false
+      "conducted": true
     },
     {
       "date": "2026-12-11",
