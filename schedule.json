@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-09T15:42:35",
-  "today": "2026-12-09",
+  "generated_at": "2026-12-12T23:31:37",
+  "today": "2026-12-12",
   "today_week_type": "numerator",
   "today_week_label": "Чисельник",
   "groups": [
@@ -4617,7 +4617,7 @@
       "time": "08:30–09:15",
       "group": "МБК-1",
       "subject": "🤖 Інженерна та компютерна графіка",
-      "conducted": false
+      "conducted": true
     },
     {
       "date": "2026-12-11",
@@ -4629,31 +4629,7 @@
       "time": "09:20–10:05",
       "group": "МБК-1",
       "subject": "🤖 Інженерна та компютерна графіка",
-      "conducted": false
-    },
-    {
-      "date": "2026-12-11",
-      "weekday_index": 4,
-      "weekday": "П’ятниця",
-      "week_type": "numerator",
-      "week_type_label": "Чисельник",
-      "lesson": 5,
-      "time": "12:00–12:45",
-      "group": "Е-21",
-      "subject": "📐 Креслення",
-      "conducted": false
-    },
-    {
-      "date": "2026-12-11",
-      "weekday_index": 4,
-      "weekday": "П’ятниця",
-      "week_type": "numerator",
-      "week_type_label": "Чисельник",
-      "lesson": 6,
-      "time": "12:50–13:35",
-      "group": "Е-21",
-      "subject": "📐 Креслення",
-      "conducted": false
+      "conducted": true
     },
     {
       "date": "2026-12-14",
@@ -4701,6 +4677,30 @@
       "time": "09:20–10:05",
       "group": "Р-11",
       "subject": "💻 Інформаціні технології",
+      "conducted": false
+    },
+    {
+      "date": "2026-12-15",
+      "weekday_index": 1,
+      "weekday": "Вівторок",
+      "week_type": "denominator",
+      "week_type_label": "Знаменник",
+      "lesson": 5,
+      "time": "12:20–13:05",
+      "group": "Е-21",
+      "subject": "📐 Креслення",
+      "conducted": false
+    },
+    {
+      "date": "2026-12-15",
+      "weekday_index": 1,
+      "weekday": "Вівторок",
+      "week_type": "denominator",
+      "week_type_label": "Знаменник",
+      "lesson": 6,
+      "time": "13:10–13:55",
+      "group": "Е-21",
+      "subject": "📐 Креслення",
       "conducted": false
     }
   ]
