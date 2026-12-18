@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T19:24:44",
-  "today": "2026-12-15",
+  "generated_at": "2026-12-18T22:47:32",
+  "today": "2026-12-18",
   "today_week_type": "denominator",
   "today_week_label": "Знаменник",
   "groups": [
@@ -4737,7 +4737,7 @@
       "time": "08:30–09:15",
       "group": "Т-11",
       "subject": "📐 Креслення",
-      "conducted": false
+      "conducted": true
     },
     {
       "date": "2026-12-16",
@@ -4749,19 +4749,31 @@
       "time": "09:20–10:05",
       "group": "Т-11",
       "subject": "📐 Креслення",
-      "conducted": false
+      "conducted": true
     },
     {
-      "date": "2026-12-19",
-      "weekday_index": 5,
-      "weekday": "Субота",
+      "date": "2026-12-17",
+      "weekday_index": 3,
+      "weekday": "Четвер",
       "week_type": "denominator",
       "week_type_label": "Знаменник",
-      "lesson": 1,
-      "time": "08:30–09:15",
-      "group": "Р-11",
-      "subject": "💻 Інформаціні технології",
-      "conducted": false
+      "lesson": 3,
+      "time": "10:15–11:00",
+      "group": "Т-11",
+      "subject": "📐 Креслення",
+      "conducted": true
+    },
+    {
+      "date": "2026-12-17",
+      "weekday_index": 3,
+      "weekday": "Четвер",
+      "week_type": "denominator",
+      "week_type_label": "Знаменник",
+      "lesson": 4,
+      "time": "11:05–11:50",
+      "group": "Т-11",
+      "subject": "📐 Креслення",
+      "conducted": true
     }
   ]
 }
